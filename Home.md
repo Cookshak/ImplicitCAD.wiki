@@ -1,6 +1,6 @@
 See [README.md](https://github.com/colah/ImplicitCAD#readme) for an introduction to ImplicitCAD.
 
-ImplicitCad generally supports most of OpenScad language with some extensions. See the [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual), in particular [http://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language](the OpenSCAD Language)
+ImplicitCad generally supports most of OpenScad language with some extensions. See the [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual), in particular [the OpenSCAD Language](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language)
 
 ## quick syntax overview
 
