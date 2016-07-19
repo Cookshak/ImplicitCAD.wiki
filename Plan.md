@@ -1,14 +1,35 @@
 Notes for work in progress on Extopenscad:
 
+The goal is to produce a parser and interpreter(s)
+that are highly performant, 100% syntax compatible with OpenSCAD,
+and helpful to the user.
+
+Over time, the interoperability between ExtOpenscad and OpenSCAD will
+Be supported by bi-directional translation (a transpiler)
+between Haskell and OpenSCAD, and by mixing files from both languages
+by importing one into the other.
+
 Big picture:
 
 1. Create a new expression parser that is highly compatible with the current OpenSCAD
 language, and parses much more quickly.
 
+1. Create a new statement parser, faster, helpful, and able to parse 100% of OpenSCAD files.
+
 1. It should support Extopenscad syntax without sacrificing
 
 1. Provide helpful feedback to the user about compatibility and the 
 location and meaning of errors.
+
+1. Have the interpreter describe what it will not render, unimplemented features.
+
+1. Write an interpreter that will convert OpenSCAD into concise Haskell ImplicitCAD code.
+
+1. Give the user the ability to make unimplemented features in their source a fatal error.
+
+1. Create a renderer that will produce valid but not necessarily pretty OpenSCAD code.
+
+1. Consider an AST optimization pass, if there are potential performance benefits.
 
 TODO:
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
