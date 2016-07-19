@@ -16,7 +16,7 @@ language, and parses much more quickly.
 
 1. Create a new statement parser, faster, helpful, and able to parse 100% of OpenSCAD files.
 
-1. It should support Extopenscad syntax without sacrificing
+1. It should support additional Extopenscad syntax without sacrificing OpenSCAD compatibility.
 
 1. Provide helpful feedback to the user about compatibility and the 
 location and meaning of errors.
@@ -27,7 +27,8 @@ location and meaning of errors.
 
 1. Give the user the ability to make unimplemented features in their source a fatal error.
 
-1. Create a renderer that will produce valid but not necessarily pretty OpenSCAD code.
+1. Create a renderer that will produce valid but not necessarily pretty OpenSCAD code
+From an ExtOpenscad source or a Haskell source.
 
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
@@ -35,8 +36,8 @@ TODO:
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
 * Add ++ operator
 * Add ^ operator
-* Benchmark new and original expression parsers
-* Figure out how to select parser for Extopenscad on the command line and in test site.
+* Benchmark both the new and original parsers
+* Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Add more positive tests to suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
 * Test with interpreter on many files.
