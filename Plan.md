@@ -41,3 +41,4 @@ TODO:
 * Add more positive tests to suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
 * Test with interpreter on many files.
+* Add list comprehension syntax (does the interpreter support this?)
