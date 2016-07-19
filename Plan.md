@@ -1,9 +1,12 @@
 Notes for work in progress on Extopenscad:
 
 Big picture:
+
 1. Create a new expression parser that is highly compatible with the current OpenSCAD
 language, and parses much more quickly.
+
 1. It should support Extopenscad syntax without sacrificing
+
 1. Provide helpful feedback to the user about compatibility and the 
 location and meaning of errors.
 
