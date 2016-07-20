@@ -23,7 +23,7 @@ location and meaning of errors.
 
 1. Have the interpreter describe what it will not render, unimplemented features.
 
-1. Write an interpreter that will convert OpenSCAD into concise Haskell ImplicitCAD code.
+1. Write an interpreter that will convert OpenSCAD into concise Haskell ImplicitCAD source code.
 
 1. Give the user the ability to make unimplemented features in their source a fatal error.
 
@@ -33,12 +33,17 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 TODO:
-* Make function call and vector index application work recursively, so that multiple can be chained together. 
-* Add ++ operator
-* Add ^ operator
 * Benchmark both the new and original parsers
 * Figure out how to select parser for Extopenscad on the command line and in test suite.
-* Add more positive tests to suite
+* Add more positive tests to expression suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
 * Test with interpreter on many files.
 * Add list comprehension syntax (does the interpreter support this?)
+* Check operator precedence and associativity more thoroughly.
+* Begin writing a statement parser.
+
+DONE
+* Make function call and vector index application work recursively, so that multiple can be chained together. 
+* Add ++ operator
+* Add ^ operator
+* the expression parser handles most OpenSCAD syntax, including let expression, list generation, vectors. 
