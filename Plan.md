@@ -37,7 +37,7 @@ TODO:
 * Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Add more positive tests to expression suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
-* Test with interpreter on many files.
+* Test using the OpenSCAD test suite that produces echo output to show expressions are working.
 * Add list comprehension syntax (does the interpreter support this?)
 * Check operator precedence and associativity more thoroughly.
 * Begin writing a statement parser.
@@ -47,3 +47,11 @@ DONE
 * Add ++ operator
 * Add ^ operator
 * the expression parser handles most OpenSCAD syntax, including let expression, list generation, vectors. 
+
+Links to OpenSCAD automated testing examples:
+
+https://github.com/openscad/openscad/blob/master/tests/CMakeLists.txt#L1559
+
+https://github.com/openscad/openscad/blob/master/tests/regression/echotest/norm-tests-expected.echo
+
+https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-values.scad
