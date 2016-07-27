@@ -33,6 +33,8 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 TODO:
+* Finish writing the new statement parser
+* Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
 * Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Add more positive tests to expression suite
@@ -40,7 +42,6 @@ TODO:
 * Test using the OpenSCAD test suite that produces echo output to show expressions are working.
 * Add list comprehension syntax (does the interpreter support this?)
 * Check operator precedence and associativity more thoroughly.
-* Begin writing a statement parser.
 
 DONE
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
