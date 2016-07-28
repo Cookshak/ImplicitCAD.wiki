@@ -9,7 +9,7 @@ Be supported by bi-directional translation (a transpiler)
 between Haskell and OpenSCAD, and by mixing files from both languages
 by importing one into the other.
 
-Big picture:
+## Big picture:
 
 1. Create a new expression parser that is highly compatible with the current OpenSCAD
 language, and parses much more quickly.
@@ -32,7 +32,7 @@ From an ExtOpenscad source or a Haskell source.
 
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
-TODO:
+## TODO:
 * Finish writing the new statement parser
 * Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
@@ -43,11 +43,13 @@ TODO:
 * Add list comprehension syntax (does the interpreter support this?)
 * Check operator precedence and associativity more thoroughly.
 
-DONE
+## DONE
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
 * Add ++ operator
 * Add ^ operator
 * the expression parser handles most OpenSCAD syntax, including let expression, list generation, vectors. 
+
+## Notes
 
 Links to OpenSCAD automated testing examples:
 
@@ -56,3 +58,13 @@ https://github.com/openscad/openscad/blob/master/tests/CMakeLists.txt#L1559
 https://github.com/openscad/openscad/blob/master/tests/regression/echotest/norm-tests-expected.echo
 
 https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-values.scad
+
+## Features to add/resolve
+
+* OpenSCAD allows defaults on parameters of functions.
+
+* ExtOpenscad allows passing of lambda expressions as named arguments to modules and maybe to functions.
+
+* Create levels and types of feedback: error, warning, advice. Or incompatibility, 
+
+* 
