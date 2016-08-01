@@ -34,9 +34,9 @@ From an ExtOpenscad source or a Haskell source.
 
 ## TODO:
 * Finish writing the new statement parser
-* * Allow patterns using data Pattern in function calls, assignment, for statements
-* * Make an echo module to behave more like OpenSCAD's echo
-* * Make a for module, allowing list comprehension, nested loops in a single statement
+  * Allow patterns using data Pattern in function calls, assignment, for statements
+  * Make an echo module to behave more like OpenSCAD's echo
+  * Make a for module, allowing list comprehension, nested loops in a single statement
 * Implement include and use syntax in lexer
 * Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
