@@ -35,9 +35,8 @@ From an ExtOpenscad source or a Haskell source.
 ## TODO:
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
-  * Make an echo module to behave more like OpenSCAD's echo
   * Make a for module, allowing list comprehension, nested loops in a single statement
-* Implement include and use syntax in lexer
+* Implement include and use syntax in lexer, if possible.
 * Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
 * Figure out how to select parser for Extopenscad on the command line and in test suite.
@@ -51,7 +50,8 @@ From an ExtOpenscad source or a Haskell source.
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
 * Add ++ operator
 * Add ^ operator
-* the expression parser handles most OpenSCAD syntax, including let expression, list generation, vectors. 
+* the expression parser handles most OpenSCAD syntax, including let expression, list generation, vectors.
+* Make an echo module to behave more like OpenSCAD's echo.
 
 ## Notes
 
