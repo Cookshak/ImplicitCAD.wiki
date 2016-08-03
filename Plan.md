@@ -36,6 +36,7 @@ From an ExtOpenscad source or a Haskell source.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
   * Make a for module, allowing list comprehension, nested loops in a single statement
+  * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
 * Implement include and use syntax in lexer, if possible.
 * Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
