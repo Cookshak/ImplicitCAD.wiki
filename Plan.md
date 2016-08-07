@@ -33,21 +33,21 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 ## TODO:
+* Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
-  * Make a for module, allowing list comprehension, nested loops in a single statement
-  * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
 * Implement include and use syntax in lexer, if possible.
-* Leverage the huge number of tests in the OpenSCAD project
 * Benchmark both the new and original parsers
-* Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Add more positive tests to expression suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
-* Test using the OpenSCAD test suite that produces echo output to show expressions are working.
+* Leverage the huge number of tests in the OpenSCAD project
+  * Test using the OpenSCAD test suite that produces echo output to show expressions are working.
 * Add list comprehension syntax (does the interpreter support this?)
 * Check operator precedence and associativity more thoroughly.
 
 ## DONE
+* Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
+* Make a for module, allowing list comprehension, nested loops in a single statement
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
 * Add ++ operator
 * Add ^ operator
