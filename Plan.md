@@ -36,7 +36,7 @@ From an ExtOpenscad source or a Haskell source.
 * Figure out how to select parser for Extopenscad on the command line and in test suite.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
-* Implement include and use syntax in lexer, if possible.
+* Implement include and use syntax, but not at the lexical level. See note below.
 * Benchmark both the new and original parsers
 * Add more positive tests to expression suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
@@ -72,4 +72,5 @@ https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-value
 
 * Create levels and types of feedback: error, warning, advice. Or incompatibility, 
 
-* 
+* include and use are performed at the lexical level in OpenSCAD. This would be a lot of messy work in Haskell.
+ Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these treasuries will be statement-level syntactic features.
