@@ -1,7 +1,7 @@
 Notes for work in progress on Extopenscad:
 
-The goal is to produce a parser and interpreter(s)
-that are highly performant, 100% syntax compatible with OpenSCAD,
+The goal of this fork is to produce a parser and interpreter(s)
+that are highly performant, 100% (99.99?) syntax compatible with OpenSCAD,
 and helpful to the user.
 
 Over time, the interoperability between ExtOpenscad and OpenSCAD will
@@ -14,9 +14,9 @@ by importing one into the other.
 1. Create a new expression parser that is highly compatible with the current OpenSCAD
 language, and parses much more quickly.
 
-1. Create a new statement parser, faster, helpful, and able to parse 100% of OpenSCAD files.
+1. Create a new statement parser, faster, helpful, and able to parse 99.99% of real world OpenSCAD files. See notes below for exceptions.
 
-1. It should support additional Extopenscad syntax without sacrificing OpenSCAD compatibility.
+1. Support additional Extopenscad syntax without sacrificing OpenSCAD compatibility.
 
 1. Provide helpful feedback to the user about compatibility and the 
 location and meaning of errors.
@@ -33,7 +33,7 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 ## TODO:
-* Figure out how to select parser for Extopenscad on the command line and in test suite.
+* Modify the parser test suite to select parser based on command line flags, and to run both by default.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
 * Implement include and use syntax, but not at the lexical level. See note below.
@@ -46,7 +46,7 @@ From an ExtOpenscad source or a Haskell source.
 * Check operator precedence and associativity more thoroughly.
 
 ## DONE
-
+* Enable user to choose which parser to use on the command line of ExtOpenscad.
 * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
 * Make a for module, allowing list comprehension, nested loops in a single statement
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
