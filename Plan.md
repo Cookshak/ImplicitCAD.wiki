@@ -46,6 +46,7 @@ From an ExtOpenscad source or a Haskell source.
 * Check operator precedence and associativity more thoroughly.
 
 ## DONE
+
 * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
 * Make a for module, allowing list comprehension, nested loops in a single statement
 * Make function call and vector index application work recursively, so that multiple can be chained together. 
@@ -73,4 +74,4 @@ https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-value
 * Create levels and types of feedback: error, warning, advice. Or incompatibility, 
 
 * include and use are performed at the lexical level in OpenSCAD. This would be a lot of messy work in Haskell.
- Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these treasuries will be statement-level syntactic features.
+ Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these features will be statement-level syntax, not lexical.
