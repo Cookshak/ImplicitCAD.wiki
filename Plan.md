@@ -37,15 +37,19 @@ From an ExtOpenscad source or a Haskell source.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
 * Implement include and use syntax, but not at the lexical level. See note below.
-* Benchmark both the new and original parsers
 * Add more positive tests to expression suite
 * Add negative tests to suite to show invalid syntax fails nicely, e.g. "3 +" or "[1 : 2 : ]"
 * Leverage the huge number of tests in the OpenSCAD project
   * Test using the OpenSCAD test suite that produces echo output to show expressions are working.
-* Add list comprehension syntax (does the interpreter support this?)
+* Add list comprehension syntax and add support in the interpreter.
 * Check operator precedence and associativity more thoroughly.
+* Look at error messages generated for different types of syntax errors and try to make them more helpful. 
+* Add warning messages for lint-like checking. For example, multiple extraneous commas may be parsed
+As correct, as per OpenSCAD, but it is probably a typo, so issue a warning message. Same with empty 
+statements in some contexts, especially extraneous commas and childless for loops.
 
 ## DONE
+* Benchmark both the new and original parsers
 * Enable user to choose which parser to use on the command line of ExtOpenscad.
 * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
 * Make a for module, allowing list comprehension, nested loops in a single statement
@@ -74,4 +78,4 @@ https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-value
 * Create levels and types of feedback: error, warning, advice. Or incompatibility, 
 
 * include and use are performed at the lexical level in OpenSCAD. This would be a lot of messy work in Haskell.
- Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these features will be statement-level syntax, not lexical.
+ Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these features will be statement-level syntax, not lexical
