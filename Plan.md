@@ -33,6 +33,7 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 ## TODO:
+* Fix function evaluation.
 * Modify the parser test suite to select parser based on command line flags, and to run both by default.
 * Finish writing the new statement parser
   * Allow patterns using data Pattern in function calls, assignment, for statements
