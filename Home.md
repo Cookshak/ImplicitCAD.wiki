@@ -1,6 +1,6 @@
 See [README.md](https://github.com/colah/ImplicitCAD#readme) for an introduction to ImplicitCAD.
 
-See the [Plan](Plan)
+See the [Plan](Plan) for this fork. 
 
 ImplicitCad generally supports most of OpenScad language with some extensions. See the [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual), in particular [the OpenSCAD Language](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language)
 
