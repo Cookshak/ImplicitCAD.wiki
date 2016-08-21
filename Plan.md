@@ -62,6 +62,8 @@ statements in some contexts, especially extraneous commas and childless for loop
 
 ## Notes
 
+The various [syntaxes of formal parameters and arguments].
+
 Links to OpenSCAD automated testing examples:
 
 https://github.com/openscad/openscad/blob/master/tests/CMakeLists.txt#L1559
