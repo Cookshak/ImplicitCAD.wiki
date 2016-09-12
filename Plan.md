@@ -33,6 +33,8 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 ## TODO:
+* Modify interpreter to return a sequence of messages with metadata instead of printing to stdout.
+* Build a test suite to compile input files, save the output in several formats and allow a comparison with a set of expected results.
 * Fix function evaluation.
 * Modify the parser test suite to select parser based on command line flags, and to run both by default.
 * Finish writing the new statement parser
