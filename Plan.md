@@ -33,7 +33,6 @@ From an ExtOpenscad source or a Haskell source.
 1. Consider an AST optimization pass, if there are potential performance benefits.
 
 ## TODO:
-* Modify interpreter to return a sequence of messages with metadata instead of printing to stdout.
 * Build a test suite to compile input files, save the output in several formats and allow a comparison with a set of expected results.
 * Fix function evaluation.
 * Modify the parser test suite to select parser based on command line flags, and to run both by default.
@@ -52,6 +51,7 @@ As correct, as per OpenSCAD, but it is probably a typo, so issue a warning messa
 statements in some contexts, especially extraneous commas and childless for loops.
 
 ## DONE
+* Modify interpreter to return a sequence of messages with metadata instead of printing to stdout.
 * Benchmark both the new and original parsers
 * Enable user to choose which parser to use on the command line of ExtOpenscad.
 * Pass child statements, lazily evaluated and unevaluated, to vararg modules to enable the module to control how the children are bound to variables and how many times they are repeated.
