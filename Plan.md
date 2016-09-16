@@ -84,3 +84,24 @@ https://github.com/openscad/openscad/blob/master/testdata/scad/misc/vector-value
 
 * include and use are performed at the lexical level in OpenSCAD. This would be a lot of messy work in Haskell.
  Parsing include/use at the lexical level allows one to do interesting things that most people wouldn't think of doing, and most would regret doing. Therefore, as a deliberate break from compatibility with OpenSCAD, these features will be statement-level syntax, not lexical
+
+## File-based regression test
+
+* Run all input files in each mode: Orig parser, Alt parser, Alt parser + OpenSCAD compatibility.
+
+* tests
+  * testdata
+  * baseline
+    * orig
+    * alt
+    * altcompat
+      * stdout
+      * stlbin
+      * png2
+      * png3
+      * scad2
+      * scad3
+      * svg
+      * obj
+      * gcode
+   * testoutput
